@@ -1,4 +1,4 @@
-<img width="3286" height="1080" alt="image" src="https://github.com/user-attachments/assets/a8f8b0c1-6042-41fe-9f81-d1cecc8f7bc5" /># Data-Science
+<img width="3286" height="1080" alt="image" src="" /># Data-Science
 Dimensionality Reduction Analysis
 
 # Scree Plot
